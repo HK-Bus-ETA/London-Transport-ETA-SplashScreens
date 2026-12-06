@@ -3,9 +3,10 @@
 		{
 			"imageName": "trafalgar_square_bus_stop.jpg",
 			"description": {
-				"en": "Trafalgar Square\nThunderingTyphoons! · CC BY-SA 4.0"
+				"en": "Trafalgar Square"
 			},
-			"orientation": "portrait"
+			"orientation": "portrait",
+			"credit": "ThunderingTyphoons! · CC BY-SA 4.0"
 		}
 	]
 }
